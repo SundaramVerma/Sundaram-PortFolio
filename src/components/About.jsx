@@ -43,12 +43,12 @@ const About = () => {
     { icon: '⭐', title: '4★ on CodeChef', desc: 'Max Rating: 1832' },
     { icon: '🗡️', title: 'Knight on LeetCode', desc: 'Max Rating: 1937' },
     { icon: '💻', title: '1700+ Problems Solved', desc: 'Across multiple platforms' },
-    { icon: '🎓', title: 'NIT Silchar Graduate', desc: 'B.Tech CSE, CGPA: 8.37' },
-    { icon: '👨‍💻', title: 'SDE at Blue Yonder', desc: 'Building enterprise solutions' },
+    { icon: '🎓', title: 'NIT Silchar Graduate', desc: 'B.Tech CSE, CGPA: 7.90' },
+    { icon: '👨‍💻', title: 'SDE at Adobe', desc: 'Building enterprise solutions' },
   ]
 
   const techExpertise = [
-    { category: 'Backend', skills: ['Spring Boot', 'Node.js', 'Express.js', 'NestJS', 'Kafka', 'REST APIs'] },
+    { category: 'Backend', skills: ['React JS', 'Node.js', 'Express.js', 'NestJS', 'Kafka', 'REST APIs'] },
     { category: 'Frontend', skills: ['React', 'Next.js', 'TypeScript', 'Tailwind CSS', 'Redux'] },
     { category: 'Databases', skills: ['MongoDB', 'PostgreSQL', 'MySQL', 'Redis'] },
     { category: 'DevOps', skills: ['Docker', 'Git', 'Azure', 'AWS', 'CI/CD'] },
@@ -59,7 +59,7 @@ const About = () => {
       <SectionHeader
         eyebrow="About Me"
         title="The engineer behind the code"
-        description="I’m Ankit Raj, a software engineer who enjoys turning ideas into reliable, scalable software."
+        description="I’m Sundaram Verma, a software engineer who enjoys turning ideas into reliable, scalable software."
         align="center"
       />
 
@@ -341,6 +341,8 @@ const About = () => {
             {[
               { name: 'LeetCode', href: codingProfiles.leetcode },
               { name: 'Codeforces', href: codingProfiles.codeforces },
+              { name: 'CodeChef', href: codingProfiles.codechef },
+              { name: 'GeeksforGeeks', href: codingProfiles.gfg },
             ].map((profile, index) => (
               <motion.a
                 key={profile.name}
@@ -503,7 +505,7 @@ const About = () => {
             {[
               'Started coding out of curiosity—small scripts, experiments, and learning the web.',
               'Built first full-stack projects and explored backend + frontend ecosystems.',
-              'Now at Blue Yonder, growing as a backend engineer while polishing DX and product craft.',
+              'Now at Adobe, growing as a backend engineer while polishing DX and product craft.',
             ].map((item, index) => (
               <motion.li 
                 key={index} 

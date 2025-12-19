@@ -1,5 +1,6 @@
 @import url('https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&display=swap');
 @import url('https://fonts.googleapis.com/css2?family=Orbitron:wght@500;600;700;800;900&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Syne:wght@400;500;600;700;800&display=swap');
 
 @tailwind base;
 @tailwind components;
@@ -665,18 +666,66 @@ input:focus, textarea:focus {
   animation: pulseRing 2s infinite;
 }
 
-/* Gradient Text Animation */
+/* Gradient Text Animation - Enhanced with more colors */
 .gradient-text-animated {
-  background: linear-gradient(90deg, #22d3ee, #3b82f6, #8b5cf6, #22d3ee);
-  background-size: 300% 100%;
+  background: linear-gradient(90deg, #22d3ee, #3b82f6, #8b5cf6, #f59e0b, #10b981, #22d3ee);
+  background-size: 400% 100%;
   -webkit-background-clip: text;
   background-clip: text;
   -webkit-text-fill-color: transparent;
-  animation: gradient-flow 3s ease infinite;
+  animation: gradient-flow 6s ease infinite;
 }
 
 @keyframes gradient-flow {
   0%, 100% { background-position: 0% 50%; }
   50% { background-position: 100% 50%; }
+}
+
+/* Line clamp utility */
+.line-clamp-3 {
+  display: -webkit-box;
+  -webkit-line-clamp: 3;
+  -webkit-box-orient: vertical;
+  overflow: hidden;
+}
+
+/* Color accent hover effects */
+.hover-glow-amber:hover {
+  box-shadow: 0 0 30px rgba(245, 158, 11, 0.2);
+}
+
+.hover-glow-emerald:hover {
+  box-shadow: 0 0 30px rgba(16, 185, 129, 0.2);
+}
+
+.hover-glow-purple:hover {
+  box-shadow: 0 0 30px rgba(168, 85, 247, 0.2);
+}
+
+.hover-glow-rose:hover {
+  box-shadow: 0 0 30px rgba(244, 63, 94, 0.2);
+}
+
+/* Skill bar animation */
+@keyframes skill-fill {
+  from { width: 0; }
+  to { width: var(--skill-level); }
+}
+
+/* Enhanced card borders on hover */
+.card-amber-hover:hover {
+  border-color: rgba(245, 158, 11, 0.4);
+}
+
+.card-emerald-hover:hover {
+  border-color: rgba(16, 185, 129, 0.4);
+}
+
+.card-purple-hover:hover {
+  border-color: rgba(168, 85, 247, 0.4);
+}
+
+.card-cyan-hover:hover {
+  border-color: rgba(34, 211, 238, 0.4);
 }
 

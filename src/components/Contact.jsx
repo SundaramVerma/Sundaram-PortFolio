@@ -21,7 +21,7 @@ const Contact = () => {
     payload.append('email', formState.email)
     payload.append('message', formState.message)
 
-    fetch('https://formsubmit.co/ajax/araj803125@gmail.com', {
+    fetch('https://formsubmit.co/ajax/sundramvarma7236@gmail.com', {
       method: 'POST',
       body: payload,
     })
@@ -31,7 +31,7 @@ const Contact = () => {
         setFormState({ name: '', email: '', message: '' })
       })
       .catch(() => {
-        setStatus('Sorry, something went wrong. Please email me directly at araj803125@gmail.com.')
+        setStatus('Sorry, something went wrong. Please email me directly at sundramvarma7236@gmail.com.')
       })
       .finally(() => {
         setTimeout(() => setStatus(''), 5000)

@@ -1,4 +1,4 @@
-# robots.txt for Ankit Raj Portfolio
+# robots.txt for Sundaram Verma Portfolio
 User-agent: *
 Allow: /
 

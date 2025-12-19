@@ -22,7 +22,7 @@ const Footer = () => {
             animate={{ scale: [1, 1.3, 1], opacity: [0.7, 1, 0.7] }}
             transition={{ duration: 2, repeat: Infinity }}
           />
-          <span className="text-slate-100">© {new Date().getFullYear()} Ankit Raj</span>
+          <span className="text-slate-100">© {new Date().getFullYear()} Sundaram Verma</span>
         </motion.div>
         <motion.span 
           className="text-slate-400"

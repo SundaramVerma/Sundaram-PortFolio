@@ -1,7 +1,7 @@
 import { FaWhatsapp } from 'react-icons/fa'
 
 const FloatingWhatsapp = () => {
-  const whatsappLink = 'https://wa.me/916200667346?text=Hi%20Ankit%2C%20I%20need%20your%20help'
+  const whatsappLink = 'https://wa.me/917052955902text=Hi%20Ankit%2C%20I%20need%20your%20help'
 
   return (
     <a

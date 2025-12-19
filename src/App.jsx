@@ -7,6 +7,7 @@ import Education from './components/Education'
 import Skills from './components/Skills'
 import Projects from './components/Projects'
 import Experience from './components/Experience'
+import Testimonials from './components/Testimonials'
 import Contact from './components/Contact'
 import SectionHeader from './components/SectionHeader'
 import Footer from './components/Footer'
@@ -122,6 +123,14 @@ const App = () => {
             element={
               <Page>
                 <Experience />
+              </Page>
+            }
+          />
+          <Route
+            path="/testimonials"
+            element={
+              <Page>
+                <Testimonials />
               </Page>
             }
           />

@@ -60,13 +60,13 @@ const Navbar = () => {
             whileHover={{ scale: 1.1, rotate: 5 }}
             whileTap={{ scale: 0.95 }}
           >
-            <span className="text-base sm:text-lg font-semibold text-cyan-200">AR</span>
+            <span className="text-base sm:text-lg font-semibold text-cyan-200">SV</span>
           </motion.div>
           <motion.span 
             className="text-base sm:text-lg font-bold tracking-wide text-slate-50 font-orbitron group-hover:text-cyan-100 transition-colors"
             whileHover={{ x: 3 }}
           >
-            Ankit Raj
+            Sundaram Verma
           </motion.span>
         </Link>
 
